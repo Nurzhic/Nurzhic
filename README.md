@@ -21,10 +21,6 @@ Golang developer building scalable backend systems and full-stack applications.
   <img src="https://skillicons.dev/icons?i=postgres,mongodb,sqlite,docker,git,github" />
 </p>
 
-## Projects
-
-- [Mandate](https://github.com/muratkareem/mandate) — team project for Zcash treasury approvals in Unstoppable Wallet. Product Designer and QA Engineer.
-
 ## Education
 
 **Astana IT University**
